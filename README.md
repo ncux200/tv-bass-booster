@@ -35,7 +35,7 @@ Most bass booster apps use limiters, dynamic compressors, or `LoudnessEnhancer` 
 
 ```text
 Downloader Code:  <YOUR_AFTVNEWS_CODE>
-Direct GitHub URL: https://github.com/<OWNER>/<REPO>/releases/latest/download/subboost-tv-latest.apk
+Direct GitHub URL: https://github.com/ncux200/tv-bass-booster/releases/latest/download/subboost-tv-latest.apk
 ```
 
 4. Install, open **SubBoost TV**, choose a preset (e.g. **Cinema Sub** or **Soundbar + Sub**), and press **OK / Left / Right** on your remote.

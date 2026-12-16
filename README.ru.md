@@ -35,7 +35,7 @@
 
 ```text
 Код Downloader:  <YOUR_AFTVNEWS_CODE>
-Прямая ссылка:   https://github.com/<OWNER>/<REPO>/releases/latest/download/subboost-tv-latest.apk
+Прямая ссылка:   https://github.com/ncux200/tv-bass-booster/releases/latest/download/subboost-tv-latest.apk
 ```
 
 4. Установите приложение, откройте **SubBoost TV**, выберите профиль (например **Кино-сабвуфер** или **Саундбар + саб**) и отрегулируйте усиление пультом.

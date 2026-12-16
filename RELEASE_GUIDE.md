@@ -8,12 +8,12 @@ Follow these steps to publish **SubBoost TV** on GitHub and install it via **Dow
 
 2. **Get your direct GitHub APK link:**
    ```text
-   https://github.com/<OWNER>/<REPO>/releases/latest/download/subboost-tv-latest.apk
+   https://github.com/ncux200/tv-bass-booster/releases/latest/download/subboost-tv-latest.apk
    ```
 
 3. **Generate your short numeric Downloader Code:**
    - Open [https://go.aftvnews.com](https://go.aftvnews.com)
-   - Paste your `https://github.com/<OWNER>/<REPO>/releases/latest/download/subboost-tv-latest.apk` link
+   - Paste `https://github.com/ncux200/tv-bass-booster/releases/latest/download/subboost-tv-latest.apk`
    - Copy the generated numeric code (e.g. `123456`) and enter it into **Downloader** on your TV!
 
-4. *(Optional)* Update `<YOUR_AFTVNEWS_CODE>` and `<OWNER>/<REPO>` in `README.md` and `README.ru.md`, then commit & push in GitHub Desktop.
+4. *(Optional)* Update `<YOUR_AFTVNEWS_CODE>` in `README.md` and `README.ru.md`, then commit & push in GitHub Desktop.
