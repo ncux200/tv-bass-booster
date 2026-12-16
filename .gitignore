@@ -1,0 +1,22 @@
+# Gradle & Build
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.navigation/
+output/
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+!gradle/wrapper/gradle-wrapper.jar
+
+# Logs & OS
+*.log
+Thumbs.db
+desktop.ini

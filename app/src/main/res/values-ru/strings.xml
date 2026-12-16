@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SubBoost TV</string>
+    <string name="app_tagline">Чистое линейное усиление сабвуфера</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_amplifier">Усиление</string>
+    <string name="tab_test_tone">Тест-тон</string>
+    <string name="tab_diagnostics">Тракт и настройка</string>
+
+    <!-- Status Badges -->
+    <string name="dsp_purity_badge">ЧИСТЫЙ ЛИНЕЙНЫЙ EQ • БЕЗ ЛИМИТЕРА • БЕЗ MBC</string>
+    <string name="status_active">АКТИВНО</string>
+    <string name="status_bypass">ОБХОД</string>
+    <string name="service_channel_name">Фоновый движок сабвуфера</string>
+    <string name="service_notification_title">SubBoost TV работает</string>
+    <string name="service_notification_text">Усиление сабвуфера: +%1$.1f дБ до %2$d Гц</string>
+    <string name="service_notification_bypass">Усилитель в режиме обхода (0 дБ)</string>
+
+    <!-- Main Controls -->
+    <string name="control_master_power">Усиление сабвуфера</string>
+    <string name="control_master_power_desc">Фоновая обработка для всех приложений</string>
+    <string name="control_sub_gain">Мощность сабвуфера</string>
+    <string name="control_sub_gain_hint">Нажмите Влево / Вправо на пульте (шаг 0.5 дБ)</string>
+    <string name="control_crossover">Частота среза</string>
+    <string name="control_crossover_hint">Верхняя граница работы сабвуфера</string>
+    <string name="control_slope">Крутизна спада</string>
+    <string name="slope_smooth">12 дБ/окт Плавная</string>
+    <string name="slope_balanced">18 дБ/окт Баланс</string>
+    <string name="slope_tight">24 дБ/окт Чёткая</string>
+    <string name="control_subsonic">Сабсоник-фильтр</string>
+    <string name="subsonic_off">Выкл (от 20 Гц)</string>
+    <string name="control_headroom">Статичный запас (Preamp)</string>
+    <string name="control_headroom_hint">Линейный пред-уровень (0 дБ = макс. громкость, минус = защита от клиппинга ЦАП)</string>
+    <string name="control_autostart">Автозапуск с ТВ</string>
+
+    <!-- Presets -->
+    <string name="presets_title">Профили систем</string>
+    <string name="preset_cinema">Кино-сабвуфер</string>
+    <string name="preset_soundbar">Саундбар + саб</string>
+    <string name="preset_aux">2.1 / AUX саб</string>
+    <string name="preset_night">Чистый тёплый</string>
+    <string name="preset_max">Макс. мощность</string>
+    <string name="preset_reference">Эталон 0 дБ</string>
+
+    <!-- Curve Visualizer -->
+    <string name="curve_title">АЧХ усиления сабвуфера (20 Гц – 500 Гц)</string>
+    <string name="curve_transparent_note">Голос и высокие частоты &gt;200 Гц не тронуты (0.0 дБ)</string>
+
+    <!-- Test Tone Screen -->
+    <string name="tone_title">Генератор калибровки сабвуфера</string>
+    <string name="tone_subtitle">Чистый 64-битный синус через активный DSP-тракт для проверки мощности сабвуфера и настройки частоты среза.</string>
+    <string name="tone_stop">Остановить звук</string>
+    <string name="tone_sweep">Свип 25–120 Гц</string>
+    <string name="tone_playing">Звучит: %1$s</string>
+    <string name="tone_idle">Готов — выберите частоту кнопкой OK</string>
+    <string name="tone_safety_note">Внимание: чистый низкочастотный синус несёт высокую энергию. Начинайте с умеренной громкости ТВ.</string>
+
+    <!-- Diagnostics Screen -->
+    <string name="diag_engine_title">Статус DSP и фоновых сессий</string>
+    <string name="diag_outputs_title">Подключённые аудиовыходы</string>
+    <string name="diag_sessions_title">Активные фоновые потоки</string>
+    <string name="diag_global_mix">Глобальный микс (Сессия 0)</string>
+    <string name="diag_per_app">Отдельные сессии приложений</string>
+    <string name="diag_deep_hook">Глубокий перехват (DUMP)</string>
+    <string name="diag_granted">Разрешено</string>
+    <string name="diag_not_granted">Не выдано (опционально)</string>
+    <string name="diag_adb_title">Глубокий перехват через ADB (для Android 11–15 Google TV)</string>
+    <string name="diag_adb_desc">Если прошивка ТВ блокирует Сессию 0 для YouTube или Spotify, выполните один раз через ADB по Wi-Fi:</string>
+    <string name="diag_arc_title">Совет для HDMI ARC / eARC и Оптики</string>
+    <string name="diag_arc_desc">В режиме Passthrough (прямой битстрим Dolby/DTS) Android не декодирует звук и не может усилить его программно. Выберите PCM в настройках цифрового выхода ТВ.</string>
+    <string name="diag_reattach">Обновить сессии</string>
+    <string name="diag_no_sessions">Нет активного фонового воспроизведения. Запустите YouTube, Plex, Kodi или музыку и вернитесь сюда.</string>
+</resources>

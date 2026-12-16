@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SubBoost TV</string>
+    <string name="app_tagline">Pure Linear Subwoofer Amplification</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_amplifier">Amplifier</string>
+    <string name="tab_test_tone">Test Tone</string>
+    <string name="tab_diagnostics">Audio Path &amp; Setup</string>
+
+    <!-- Status Badges -->
+    <string name="dsp_purity_badge">PURE LINEAR EQ • NO LIMITER • NO MBC</string>
+    <string name="status_active">ACTIVE</string>
+    <string name="status_bypass">BYPASS</string>
+    <string name="service_channel_name">Subwoofer Background Engine</string>
+    <string name="service_notification_title">SubBoost TV Active</string>
+    <string name="service_notification_text">Pure subwoofer gain: +%1$.1f dB @ %2$d Hz</string>
+    <string name="service_notification_bypass">Subwoofer amplifier in bypass (0 dB)</string>
+
+    <!-- Main Controls -->
+    <string name="control_master_power">Subwoofer Amplifier</string>
+    <string name="control_master_power_desc">Background DSP across all apps</string>
+    <string name="control_sub_gain">Subwoofer Gain</string>
+    <string name="control_sub_gain_hint">Use Left / Right on remote (0.5 dB steps)</string>
+    <string name="control_crossover">Crossover Cutoff</string>
+    <string name="control_crossover_hint">Frequency ceiling sent to subwoofer boost</string>
+    <string name="control_slope">Crossover Slope</string>
+    <string name="slope_smooth">12 dB/oct Smooth</string>
+    <string name="slope_balanced">18 dB/oct Balanced</string>
+    <string name="slope_tight">24 dB/oct Tight</string>
+    <string name="control_subsonic">Subsonic Filter</string>
+    <string name="subsonic_off">Off (Full 20 Hz)</string>
+    <string name="control_headroom">Static Headroom Trim</string>
+    <string name="control_headroom_hint">Linear pre-gain (0 dB = raw boost, negative prevents DAC clip)</string>
+    <string name="control_autostart">Start on TV Boot</string>
+
+    <!-- Presets -->
+    <string name="presets_title">System Profiles</string>
+    <string name="preset_cinema">Cinema Sub</string>
+    <string name="preset_soundbar">Soundbar + Sub</string>
+    <string name="preset_aux">2.1 / AUX Sub</string>
+    <string name="preset_night">Clean Warmth</string>
+    <string name="preset_max">Max Power</string>
+    <string name="preset_reference">Reference 0 dB</string>
+
+    <!-- Curve Visualizer -->
+    <string name="curve_title">Sub-Bass Transfer Curve (20 Hz – 500 Hz)</string>
+    <string name="curve_transparent_note">Vocals &amp; highs &gt;200 Hz remain 0.0 dB bit-transparent</string>
+
+    <!-- Test Tone Screen -->
+    <string name="tone_title">Subwoofer Calibration Tone Generator</string>
+    <string name="tone_subtitle">64-bit pure sine waves routed through the active DSP chain to verify physical subwoofer power &amp; crossover blend.</string>
+    <string name="tone_stop">Stop Tone</string>
+    <string name="tone_sweep">Sweep 25–120 Hz</string>
+    <string name="tone_playing">Playing: %1$s</string>
+    <string name="tone_idle">Ready — select a frequency with OK</string>
+    <string name="tone_safety_note">Note: Pure low-frequency sine waves carry high continuous energy. Start at moderate TV volume.</string>
+
+    <!-- Diagnostics Screen -->
+    <string name="diag_engine_title">DSP &amp; Background Session Status</string>
+    <string name="diag_outputs_title">Connected Audio Outputs</string>
+    <string name="diag_sessions_title">Background Audio Streams</string>
+    <string name="diag_global_mix">Global Output Mix (Session 0)</string>
+    <string name="diag_per_app">Dedicated Per-App Sessions</string>
+    <string name="diag_deep_hook">Enhanced Session Hook (DUMP)</string>
+    <string name="diag_granted">Granted</string>
+    <string name="diag_not_granted">Not Granted (Optional)</string>
+    <string name="diag_adb_title">Optional Deep Hook Command (Android 11–15 Google TV)</string>
+    <string name="diag_adb_desc">If your TV firmware restricts Global Mix (Session 0) for apps like YouTube or Spotify, run this once via ADB over Wi-Fi:</string>
+    <string name="diag_arc_title">HDMI ARC / eARC &amp; Optical Tip</string>
+    <string name="diag_arc_desc">If your TV audio output is set to Passthrough (raw Dolby/DTS bitstream), Android cannot modify samples before your AVR/Soundbar. Set TV Digital Audio Output to PCM for software subwoofer boost.</string>
+    <string name="diag_reattach">Refresh Audio Sessions</string>
+    <string name="diag_no_sessions">No active background media playback detected right now. Start YouTube, Plex, Kodi, or music and return here.</string>
+</resources>
